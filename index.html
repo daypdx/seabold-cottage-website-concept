@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow, noarchive">
+  <meta name="description" content="A private website concept for Seabold Cottage on Bainbridge Island.">
+  <meta name="theme-color" content="#183b32">
+  <title>Seabold Cottage — Private Bainbridge Island cottage concept</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <div class="concept-note">Independent website concept — not the current official website.</div>
+  <header class="site-header">
+    <a class="wordmark" href="./" aria-label="Seabold Cottage home">
+      <span>Seabold</span>
+      <span>Cottage</span>
+    </a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+      <span>Menu</span><span class="nav-toggle-mark" aria-hidden="true"></span>
+    </button>
+    <nav class="site-nav" id="site-nav" aria-label="Primary navigation">
+      <a href="./" aria-current="page">Home</a>
+      <a href="cottage/">The Cottage</a>
+      <a href="island/">Island Rhythm</a>
+      <a href="contact/">Plan &amp; Contact</a>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="home-hero section-pad">
+      <div class="hero-copy reveal">
+        <p class="eyebrow">Bainbridge Island, Washington</p>
+        <h1>Let the cedars<br><em>set the pace.</em></h1>
+        <p class="lede">A private cottage among the trees—made for quiet mornings, unhurried island days, and a warm return.</p>
+        <div class="hero-actions">
+          <a class="button button--primary" href="cottage/">Step inside</a>
+          <a class="text-link" href="contact/">Ask about a stay <span aria-hidden="true">↗</span></a>
+        </div>
+      </div>
+      <div class="hero-visual reveal" aria-label="Seabold Cottage and its cedar setting">
+        <figure class="photo-frame photo-frame--hero crop-legacy-wide">
+          <img src="assets/photos/hero-cottage.jpg" alt="Seabold Cottage in a green garden surrounded by trees" width="744" height="360">
+          <figcaption><span>01</span> The cottage</figcaption>
+        </figure>
+        <figure class="photo-frame photo-frame--cedars">
+          <img src="assets/photos/cottage-through-cedars.jpg" alt="A path through cedar trees leading toward the cottage" width="178" height="251">
+          <figcaption><span>02</span> The approach</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <div class="map-line" aria-hidden="true"><span></span><i></i><span></span></div>
+
+    <section class="intro-statement section-pad reveal">
+      <p class="section-index">01 / Arrive</p>
+      <div>
+        <p class="kicker">A comfortable refuge when the sea is bold.</p>
+        <h2>Close enough to explore.<br>Quiet enough to disappear.</h2>
+      </div>
+    </section>
+
+    <section class="shape-section section-pad" aria-labelledby="shape-title">
+      <div class="shape-heading reveal">
+        <p class="section-index">02 / Shape the stay</p>
+        <h2 id="shape-title">Choose your island rhythm.</h2>
+        <p>There is no itinerary here—only a place to begin.</p>
+      </div>
+      <div class="shape-selector reveal">
+        <div class="stay-tabs" role="tablist" aria-label="Shape the stay">
+          <button id="tab-settle" type="button" role="tab" aria-selected="true" aria-controls="stay-copy" data-title="Settle in" data-kicker="Light the fire. Leave the clock alone." data-body="Make coffee, open a book, and let the sitting room become the whole plan.">
+            <span>01</span> Settle in
+          </button>
+          <button id="tab-explore" type="button" role="tab" aria-selected="false" aria-controls="stay-copy" tabindex="-1" data-title="Explore the island" data-kicker="Follow curiosity, not a checklist." data-body="Take an island road, find a wooded path, or spend a while beside the water.">
+            <span>02</span> Explore the island
+          </button>
+          <button id="tab-return" type="button" role="tab" aria-selected="false" aria-controls="stay-copy" tabindex="-1" data-title="Return to quiet" data-kicker="Come back before the light goes." data-body="Step onto the deck, listen to the cedars, and let the cottage hold the evening.">
+            <span>03</span> Return to quiet
+          </button>
+        </div>
+        <div class="stay-copy" id="stay-copy" role="tabpanel" aria-live="polite" aria-labelledby="tab-settle">
+          <p class="eyebrow" id="stay-title">Settle in</p>
+          <h3 id="stay-kicker">Light the fire. Leave the clock alone.</h3>
+          <p id="stay-body">Make coffee, open a book, and let the sitting room become the whole plan.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="cottage-moment reveal">
+      <figure class="panorama crop-legacy-wide">
+        <img src="assets/photos/cottage-header.jpg" alt="Two white rocking chairs facing the cottage garden" width="744" height="360">
+      </figure>
+      <div class="moment-card">
+        <p class="eyebrow">Inside &amp; out</p>
+        <h2>A place with just enough.</h2>
+        <p>A queen bed, kitchenette, sitting room, fireplace, and deck make a simple base for time on the island. A self-serve continental breakfast eases the morning.</p>
+        <a class="text-link text-link--light" href="cottage/">See the cottage <span aria-hidden="true">→</span></a>
+      </div>
+    </section>
+
+    <section class="closing-invite section-pad reveal">
+      <p class="section-index">03 / Begin</p>
+      <div>
+        <h2>Come for the island.<br><em>Stay for the hush.</em></h2>
+        <a class="button button--primary" href="contact/">Plan your stay</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-brand"><span>Seabold</span><span>Cottage</span></div>
+    <div class="footer-contact">
+      <p>Bainbridge Island, Washington</p>
+      <a href="tel:+12068424032">206-842-4032</a>
+      <a href="mailto:stay@seaboldcottage.com">stay@seaboldcottage.com</a>
+    </div>
+    <nav class="footer-nav" aria-label="Footer navigation">
+      <a href="cottage/">The Cottage</a><a href="island/">Island Rhythm</a><a href="contact/">Plan &amp; Contact</a>
+    </nav>
+    <p class="footer-note">Independent website concept — not the current official website.</p>
+  </footer>
+</body>
+</html>
